@@ -23,6 +23,11 @@ rm -rf package/luci-app-easymesh
 git clone --depth 1 https://github.com/kenzok78/luci-app-easymesh.git package/luci-app-easymesh
 rm -rf package/luci-app-easymesh/.git
 
+# openclash 直接克隆到 package 目录
+rm -rf package/luci-app-openclash
+git clone --depth 1 https://github.com/vernesong/OpenClash.git package/luci-app-openclash
+rm -rf package/luci-app-openclash/.git
+
 echo "=== 关键包可用性检查 ==="
 find package/feeds -maxdepth 2 -type d \( \
   -name 'luci-app-ssr-plus' -o \
