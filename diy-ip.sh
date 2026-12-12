@@ -1,5 +1,5 @@
 #!/bin/bash
-# 修改默认 LAN IP 为 192.168.100.1
+# 修改默认 LAN IP 为 192.168.1.88
 # 在 make defconfig 之前、feeds 安装之后执行
 
 set -e
@@ -15,7 +15,7 @@ echo "Before:"
 grep -n '192.168.1.1' "$GEN" | head -5
 
 # 替换默认 LAN IP
-sed -i 's/192\.168\.1\.1/192.168.100.1/g' "$GEN"
+sed -i 's/192\.168\.1\.1/192.168.1.88/g' "$GEN"
 
 echo "After:"
-grep -n '192.168.100.1' "$GEN" | head -5
+grep -n '192.168.1.88' "$GEN" | head -5
