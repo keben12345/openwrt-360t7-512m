@@ -25,7 +25,7 @@ rm -rf package/luci-app-easymesh/.git
 
 # openclash 直接克隆到 package 目录
 rm -rf package/luci-app-openclash
-git clone --branch v0.47.156 https://github.com/vernesong/OpenClash.git package/luci-app-openclash
+git clone --depth=1 --single-branch --branch v0.47.156 https://github.com/vernesong/OpenClash.git package/luci-app-openclash
 rm -rf package/luci-app-openclash/.git
 
 echo "=== 关键包可用性检查 ==="
